@@ -5,7 +5,6 @@ project:
   authors:
     - name: Camilo Molina
     - name: Lina Buelvas
-  language: es
   keywords: [deep learning, backpropagation, redes convolucionales, gradiente descendente]
   toc:
     - file: index.md
