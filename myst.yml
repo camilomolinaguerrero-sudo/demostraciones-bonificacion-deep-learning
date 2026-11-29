@@ -1,0 +1,26 @@
+version: 1
+project:
+  title: Demostraciones — Bonificación
+  subtitle: "Deep Learning: MLP, gradiente descendente, redes convolucionales y profundidad"
+  authors:
+    - name: Camilo Molina
+    - name: Lina Buelvas
+  language: es
+  keywords: [deep learning, backpropagation, redes convolucionales, gradiente descendente]
+  toc:
+    - file: index.md
+    - title: Perceptrón multicapa
+      children:
+        - file: 01-gradiente-descendente.ipynb
+        - file: 02-calculo-delta.md
+        - file: 03-paso-ecm.md
+    - title: Redes convolucionales y profundidad
+      children:
+        - file: 04-gradientes-convolucion.md
+        - file: 05-retropropagacion.md
+        - file: 06-campo-receptivo.md
+        - file: 07-profundidad.md
+site:
+  template: book-theme
+  options:
+    folders: true
